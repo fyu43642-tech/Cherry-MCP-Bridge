@@ -1,0 +1,10 @@
+{
+  "reuseConnection": true,
+  "connectionIdleMs": 25000,
+  "connectionMaxAgeMs": 60000,
+  "catalogTtlMs": 30000,
+  "runWindowMs": 25000,
+  "maxRunWindowMs": 45000,
+  "pollMinMs": 1000,
+  "pollMaxMs": 5000
+}

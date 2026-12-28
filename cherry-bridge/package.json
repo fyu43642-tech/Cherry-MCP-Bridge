@@ -1,0 +1,1 @@
+{"name":"cherry-bridge","version":"0.2.0","private":true,"type":"module","dependencies":{"@cherrystudio/remote-protocol":"0.13.0","@cherrystudio/remote-transport":"0.3.0","@modelcontextprotocol/sdk":"1.32.3","jsqr":"1.4.0","pngjs":"7.0.0","ws":"8.23.4","zod":"4.6.7"}}
