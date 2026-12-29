@@ -1,10 +1,24 @@
 # Cherry MCP Bridge
 
-**Early Preview 0.2.0**. Basic installation and unpaired startup have been tested on Windows. Live pairing, paid task dispatch, professional software execution and compatibility with other operating systems have not been fully verified in this standalone edition. Use a dedicated test workspace.
-
 [中文](README.md) · [Configuration and tools](docs/guide.md) · [Security](SECURITY.md) · [Testing](CONTRIBUTING.md)
 
-Plan work in Codex and keep the implementation, tool calls and conversations in native Cherry Studio sessions. This unofficial Windows bridge helps with code maintenance, file processing and desktop software workflows where an operator needs to inspect what happened.
+**Early Preview 0.2.0**
+
+Give Codex a goal and let native Cherry Studio agents research, write code, run desktop software and test in existing project sessions. The controller can review execution records, inspect artifacts and request corrections in the same session. The bridge uses an encrypted same-machine connection and preserves command IDs, session bindings and task state.
+
+## What has been tested on Windows
+
+|Environment|Evidence|
+|---|---|
+|Original development installation|Long-term use covered pairing and authentication, session reuse, dynamic selection among authorized models, same-model and cross-model parallel runs, acceptance checks, corrections, public retrieval and on-demand compatibility checks.|
+|Desktop applications in the development installation|Blender and FreeCAD models passed artifact inspection. Codex took over the Blender script repair. The FreeCAD run failed its file-permission review.|
+|Standalone GitHub clone|Installation, local configuration, unpaired startup, discovery of all 19 tools and local identity creation passed. Agent-Reach read a public page through Jina and retrieved a specific repository via the GitHub API. A keyword search encountered a transient network failure.|
+|Standalone offline tests|Overlapping folders queued correctly. Repeated commands used lookup instead of resending. A second process read persisted state. A wrong reply triggered correction and passed after a corrected sample.|
+
+Fresh pairing, end-to-end model execution, live parallel runs and desktop application tasks on the standalone edition still need verification. Other operating systems are untested. Start with a dedicated test workspace.
+
+
+This unofficial integration supports code maintenance, batch file processing and desktop application workflows.
 
 ```mermaid
 flowchart LR
@@ -52,6 +66,6 @@ Search for reusable work first and review licensing and compatibility. Optional 
 
 First use and component changes trigger read-only checks. Inspect cherry_ping.compatibility.errors and reloadRequired. For NOT_PAIRED verify your local pairing first. For direct connection failures check the running app, local adapter and permissions. Refresh revised history anchors. Reconcile uncertain commands by original ID before further work. Reload changed code only when idle. Keep credentials, logs and work products private. Directory locks provide coordination, not OS isolation.
 
-The release copy was tested for unpaired startup, tool discovery and public retrieval. Paired execution evidence comes from the development installation. Future work prioritizes fresh installs and broader compatibility tests. See [changes](CHANGELOG.md).
+Future work prioritizes fresh installs and broader compatibility tests. See [changes](CHANGELOG.md).
 
 [MIT](LICENSE). Thanks to Cherry Studio, dsh-cherry-bridge, the MCP SDK and Agent-Reach. See [third-party notices](THIRD_PARTY.md).
